@@ -18,12 +18,14 @@ Phishing links remain one of the most common intrusion paths. Quickly triaging U
 
 ## Tech stack
 
-| Layer | Choices |
-| --- | --- |
+
+| Layer    | Choices                                         |
+| -------- | ----------------------------------------------- |
 | Frontend | React 18 · Vite 5 · React Router · Tailwind CSS |
-| Backend | Python 3 · Flask · flask-cors |
-| ML | scikit-learn · pandas · numpy · joblib |
-| Tooling | python-dotenv, npm scripts, git-ready layout |
+| Backend  | Python 3 · Flask · flask-cors                   |
+| ML       | scikit-learn · pandas · numpy · joblib          |
+| Tooling  | python-dotenv, npm scripts, git-ready layout    |
+
 
 ## Project structure
 
@@ -81,23 +83,25 @@ phishing-url-detection/
 
 ## Extracted URL features
 
-| Feature | Description |
-| --- | --- |
-| `url_length` | Characters in submitted string |
-| `domain_length` | Hostname length |
-| `num_dots` | Dot count in host |
-| `num_hyphens` | Hyphen count in host |
-| `num_digits` | Digits inside host |
-| `num_special_chars` | Symbols excluding alphanumerics, dots, hyphens |
-| `uses_https` | `1` when scheme is HTTPS |
-| `has_ip_address` | `1` when host resembles IPv4/IPv6 |
-| `has_suspicious_word` | `1` if lure keywords (`login`, `verify`, ...) appear |
-| `num_subdomains` | Simple heuristic subdomain depth |
-| `is_shortener` | `1` for known shortener hosts / risky `.ly` usage |
-| `has_at_symbol` | `1` if `@` is present |
-| `has_double_slash_after_protocol` | `1` for suspicious duplicate slash patterns |
-| `path_length` | Length of `/...` portion |
-| `query_length` | Query string length |
+
+| Feature                           | Description                                          |
+| --------------------------------- | ---------------------------------------------------- |
+| `url_length`                      | Characters in submitted string                       |
+| `domain_length`                   | Hostname length                                      |
+| `num_dots`                        | Dot count in host                                    |
+| `num_hyphens`                     | Hyphen count in host                                 |
+| `num_digits`                      | Digits inside host                                   |
+| `num_special_chars`               | Symbols excluding alphanumerics, dots, hyphens       |
+| `uses_https`                      | `1` when scheme is HTTPS                             |
+| `has_ip_address`                  | `1` when host resembles IPv4/IPv6                    |
+| `has_suspicious_word`             | `1` if lure keywords (`login`, `verify`, ...) appear |
+| `num_subdomains`                  | Simple heuristic subdomain depth                     |
+| `is_shortener`                    | `1` for known shortener hosts / risky `.ly` usage    |
+| `has_at_symbol`                   | `1` if `@` is present                                |
+| `has_double_slash_after_protocol` | `1` for suspicious duplicate slash patterns          |
+| `path_length`                     | Length of `/...` portion                             |
+| `query_length`                    | Query string length                                  |
+
 
 ## Installation instructions
 
@@ -165,11 +169,13 @@ For hosting the static build against a remote API set `VITE_API_URL=https://your
 
 ## API endpoints
 
-| Verb | Path | Purpose |
-| --- | --- | --- |
-| `GET` | `/api/health` | Liveness + model artefact discovery |
-| `GET` | `/api/model-info` | Training comparison + exported metadata |
-| `POST` | `/api/predict` | JSON `{ "url": "<string>" }` → verdict |
+
+| Verb   | Path              | Purpose                                 |
+| ------ | ----------------- | --------------------------------------- |
+| `GET`  | `/api/health`     | Liveness + model artefact discovery     |
+| `GET`  | `/api/model-info` | Training comparison + exported metadata |
+| `POST` | `/api/predict`    | JSON `{ "url": "<string>" }` → verdict  |
+
 
 ### Example prediction
 
@@ -198,13 +204,15 @@ Abbreviated JSON:
 
 Try these directly in the UI quick-test chips:
 
-| URL |
-| --- |
-| `https://www.google.com` |
-| `https://github.com` |
+
+| URL                                                     |
+| ------------------------------------------------------- |
+| `https://www.google.com`                                |
+| `https://github.com`                                    |
 | `http://secure-login-verify-account.example.com/update` |
-| `http://192.168.1.1/login/verify` |
-| `http://paypal-security-confirm.fake-domain.com` |
+| `http://192.168.1.1/login/verify`                       |
+| `http://paypal-security-confirm.fake-domain.com`        |
+
 
 ## Screenshots *(placeholder)*
 
