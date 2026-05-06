@@ -1,0 +1,38 @@
+{
+  "best_model": "Random Forest Classifier",
+  "comparison": {
+    "logistic_regression": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "feature_names": [
+    "url_length",
+    "domain_length",
+    "num_dots",
+    "num_hyphens",
+    "num_digits",
+    "num_special_chars",
+    "uses_https",
+    "has_ip_address",
+    "has_suspicious_word",
+    "num_subdomains",
+    "is_shortener",
+    "has_at_symbol",
+    "has_double_slash_after_protocol",
+    "path_length",
+    "query_length"
+  ],
+  "class_labels": {
+    "0": "Legitimate",
+    "1": "Phishing"
+  }
+}
