@@ -16,6 +16,8 @@ Phishing links remain one of the most common intrusion paths. Quickly triaging U
 - **Persistence**: classifier + scalers + metric snapshot saved under `backend/models/`.
 - **Recent checks** tracked client-side (`localStorage`).
 
+
+
 ## Tech stack
 
 
@@ -214,14 +216,20 @@ Try these directly in the UI quick-test chips:
 | `http://paypal-security-confirm.fake-domain.com`        |
 
 
-## Screenshots *(placeholder)*
+## Screenshots
 
-Replace with your captures after running both servers locally:
 
-```text
-![Home dashboard](./docs/screenshots/home.png)
-![Prediction result](./docs/screenshots/result.png)
-![Model metrics](./docs/screenshots/metrics.png)
+
+<img width="2880" height="1800" alt="home" src="https://github.com/user-attachments/assets/f7e66b37-f246-49f7-873e-ef80427c880f" />
+
+<img width="2095" height="939" alt="phishing " src="https://github.com/user-attachments/assets/016dae6e-673f-4d92-9c5d-fac3e2e089c1" />
+
+<img width="2091" height="948" alt="reliable " src="https://github.com/user-attachments/assets/57d29089-8aba-4729-8f7e-79e6fdf80d05" />
+
+<img width="2880" height="1800" alt="Screenshot 2026-05-06 at 17 02 28" src="https://github.com/user-attachments/assets/36ebc9dd-c2a3-42d1-a8f9-ec1624c7f55c" />
+
+
+
 ```
 
 > Tip: export PNGs (`⌘⇧5` macOS / Snipping Tool Windows) once the UI reflects your styling tweaks.
@@ -258,5 +266,8 @@ git branch -M main
 git remote add origin https://github.com/<your-user>/<your-repo>.git
 git push -u origin main
 ```
+
+
+
 
 Happy hunting — responsibly.
